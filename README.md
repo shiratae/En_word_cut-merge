@@ -1,6 +1,3 @@
-# En_word_cut-merge
-英単語音源整理ツール
-
 # English Vocabulary Audio Organizer
 
 英単語帳のページ単位音源を、自動で「単語番号単位」「50単語区切り」などへ再構成するツールです。
